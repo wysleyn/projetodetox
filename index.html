@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Detox Feminino — Sucos Naturais Para Mulheres 35+</title>
+  <meta name="description" content="Descubra os sucos naturais que estão ajudando mulheres 35+ a desinchar, recuperar a energia e voltar a se sentir bem. E-book completo por apenas R$ 24,90.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Projeto Detox Feminino — Sucos Naturais Para Mulheres 35+">
+  <meta property="og:description" content="Descubra os sucos naturais que estão ajudando mulheres 35+ a desinchar, recuperar a energia e voltar a se sentir bem.">
+  <meta property="og:image" content="mockup.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+
+  <!-- PIXEL DA META - COLAR AQUI -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: #1A1A1A;
+      background: #fff;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== VARIABLES ===== */
+    :root {
+      --verde-escuro: #2D5A27;
+      --verde-claro: #8CB369;
+      --bege: #F5F0E8;
+      --dourado: #C9A84C;
+      --texto: #1A1A1A;
+      --texto-sec: #555555;
+      --branco: #FFFFFF;
+      --max-w: 1100px;
+      --pad-desk: 90px 20px;
+      --pad-mob: 55px 18px;
+    }
+
+    /* ===== UTILITIES ===== */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.25; }
+    p { font-size: 1rem; color: var(--texto-sec); }
+
+    /* ===== BUTTONS ===== */
+    .btn-primary {
+      display: inline-block;
+      background: var(--verde-escuro);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 18px 38px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(45,90,39,0.30);
+      transition: all 0.3s ease;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+    .btn-primary:hover {
+      background: #1e3d1a;
+      box-shadow: 0 10px 32px rgba(45,90,39,0.42);
+      transform: translateY(-2px);
+    }
+    .btn-dourado {
+      display: inline-block;
+      background: var(--dourado);
+      color: var(--texto);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 20px 42px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(201,168,76,0.35);
+      transition: all 0.3s ease;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+    .btn-dourado:hover {
+      background: #b5922f;
+      box-shadow: 0 10px 32px rgba(201,168,76,0.50);
+      transform: translateY(-2px);
+    }
+    .btn-full { width: 100%; display: block; }
+
+    /* ===== BADGE ===== */
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.85);
+      color: var(--verde-escuro);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 7px 18px;
+      border-radius: 50px;
+      letter-spacing: 0.8px;
+      margin-bottom: 22px;
+      border: 1.5px solid var(--verde-claro);
+    }
+
+    /* ===== SECTION SPACING ===== */
+    section { padding: 90px 0; }
+
+    /* ===== SECTION TITLES ===== */
+    .section-title {
+      text-align: center;
+      margin-bottom: 14px;
+      color: var(--texto);
+    }
+    .section-subtitle {
+      text-align: center;
+      font-size: 1.05rem;
+      color: var(--texto-sec);
+      max-width: 680px;
+      margin: 0 auto 50px;
+    }
+
+    /* ===== DIVIDER ===== */
+    .divider {
+      width: 60px;
+      height: 3px;
+      background: var(--verde-claro);
+      border-radius: 2px;
+      margin: 16px auto 42px;
+    }
+
+    /* ================================================
+       SEÇÃO 1: HERO
+    ================================================ */
+    #hero {
+      background: linear-gradient(135deg, #8CB369 0%, #b8d49a 40%, #F5F0E8 100%);
+      padding: 90px 0 80px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hero-text h1 {
+      font-size: clamp(1.9rem, 4.5vw, 3.1rem);
+      color: var(--verde-escuro);
+      line-height: 1.18;
+      margin-bottom: 20px;
+    }
+    .hero-text p {
+      font-size: 1.05rem;
+      color: #444;
+      margin-bottom: 36px;
+      max-width: 500px;
+    }
+    .hero-trust {
+      margin-top: 18px;
+      font-size: 0.82rem;
+      color: #555;
+      letter-spacing: 0.3px;
+    }
+    .hero-image {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-image img {
+      width: 100%;
+      max-width: 440px;
+      border-radius: 18px;
+      filter: drop-shadow(0 20px 50px rgba(45,90,39,0.22));
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* ================================================
+       SEÇÃO 2: DOR
+    ================================================ */
+    #dor { background: #fff; }
+    .dor-list {
+      list-style: none;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+    .dor-list li {
+      font-size: 1.08rem;
+      color: var(--texto);
+      padding: 14px 0;
+      border-bottom: 1px solid #f0ebe0;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-weight: 500;
+    }
+    .dor-list li:last-child { border-bottom: none; }
+    .dor-emoji { font-size: 1.3rem; flex-shrink: 0; }
+    .dor-text-block {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 1.02rem;
+      line-height: 1.8;
+      color: var(--texto-sec);
+    }
+    .dor-text-block strong { color: var(--verde-escuro); }
+
+    /* ================================================
+       SEÇÃO 3: PRODUTO
+    ================================================ */
+    #produto { background: var(--bege); }
+    .produto-mockup {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 50px;
+    }
+    .produto-mockup img {
+      width: 100%;
+      max-width: 340px;
+      border-radius: 14px;
+      filter: drop-shadow(0 16px 40px rgba(45,90,39,0.18));
+    }
+    .beneficios-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      max-width: 750px;
+      margin: 0 auto 36px;
+    }
+    .beneficio-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.97rem;
+      color: var(--texto);
+      background: #fff;
+      padding: 14px 18px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      font-weight: 500;
+    }
+    .check-icon { color: var(--verde-claro); font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+    .produto-bottom-text {
+      text-align: center;
+      font-size: 0.97rem;
+      color: var(--texto-sec);
+      margin-bottom: 40px;
+    }
+    .produto-cta { text-align: center; }
+
+    /* ================================================
+       SEÇÃO 4: O QUE VOCÊ RECEBE
+    ================================================ */
+    #recebe { background: var(--verde-claro); padding: 90px 0; }
+    #recebe .section-title { color: #fff; }
+    #recebe .section-subtitle { color: rgba(255,255,255,0.88); }
+    #recebe .divider { background: rgba(255,255,255,0.5); }
+    .recebe-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .recebe-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 28px 22px;
+      box-shadow: 0 6px 28px rgba(0,0,0,0.10);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .recebe-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 38px rgba(0,0,0,0.15);
+    }
+    .recebe-emoji { font-size: 2.4rem; margin-bottom: 14px; display: block; }
+    .recebe-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--verde-escuro);
+      margin-bottom: 4px;
+    }
+    .recebe-subtitle {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--dourado);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      margin-bottom: 10px;
+    }
+    .recebe-card p {
+      font-size: 0.87rem;
+      color: var(--texto-sec);
+      line-height: 1.55;
+    }
+
+    /* ================================================
+       SEÇÃO 5: PARA QUEM É
+    ================================================ */
+    #paraquem { background: #fff; }
+    .paraquem-list {
+      list-style: none;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .paraquem-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid #f0ebe0;
+      font-size: 1.02rem;
+      color: var(--texto);
+      font-weight: 500;
+    }
+    .paraquem-list li:last-child { border-bottom: none; }
+
+    /* ================================================
+       SEÇÃO 6: RESULTADOS
+    ================================================ */
+    #resultados { background: var(--bege); }
+    .resultados-list {
+      list-style: none;
+      max-width: 620px;
+      margin: 0 auto 28px;
+    }
+    .resultados-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 0;
+      font-size: 1.02rem;
+      color: var(--texto);
+      border-bottom: 1px solid #e8e0d0;
+      font-weight: 500;
+    }
+    .resultados-list li:last-child { border-bottom: none; }
+    .resultados-note {
+      text-align: center;
+      font-size: 0.88rem;
+      color: #888;
+      font-style: italic;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* ================================================
+       SEÇÃO 7: ANTES E DEPOIS
+    ================================================ */
+    #antesdepois { background: #fff; }
+    .ad-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .ad-col {
+      border-radius: 14px;
+      padding: 34px 28px;
+    }
+    .ad-antes { background: #FFF0F0; }
+    .ad-depois { background: #F0FFF0; }
+    .ad-col-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+      letter-spacing: 1px;
+    }
+    .ad-antes .ad-col-title { color: #c0392b; }
+    .ad-depois .ad-col-title { color: var(--verde-escuro); }
+    .ad-list { list-style: none; }
+    .ad-list li {
+      padding: 9px 0;
+      font-size: 0.97rem;
+      color: var(--texto);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid rgba(0,0,0,0.07);
+      font-weight: 500;
+    }
+    .ad-list li:last-child { border-bottom: none; }
+
+    /* ================================================
+       SEÇÃO 8: COMO FUNCIONA
+    ================================================ */
+    #comofunciona { background: var(--bege); }
+    .passos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-bottom: 52px;
+    }
+    .passo-item {
+      text-align: center;
+      padding: 36px 26px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+      transition: transform 0.3s ease;
+    }
+    .passo-item:hover { transform: translateY(-4px); }
+    .passo-num {
+      width: 60px;
+      height: 60px;
+      background: var(--verde-escuro);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0 auto 20px;
+    }
+    .passo-item h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: var(--verde-escuro);
+      margin-bottom: 12px;
+    }
+    .passo-item p {
+      font-size: 0.93rem;
+      color: var(--texto-sec);
+    }
+    .comofunciona-cta { text-align: center; }
+
+    /* ================================================
+       SEÇÃO 9: OFERTA E PREÇO
+    ================================================ */
+    #oferta { background: #fff; }
+    .oferta-intro {
+      text-align: center;
+      font-size: 1.05rem;
+      color: var(--texto-sec);
+      max-width: 560px;
+      margin: 0 auto 48px;
+    }
+    .oferta-card {
+      max-width: 500px;
+      margin: 0 auto;
+      border: 2px solid var(--dourado);
+      border-radius: 18px;
+      box-shadow: 0 16px 60px rgba(0,0,0,0.13);
+      padding: 44px 38px;
+      background: #fff;
+      text-align: center;
+    }
+    .oferta-badge {
+      display: inline-block;
+      background: var(--dourado);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 18px;
+      border-radius: 50px;
+      letter-spacing: 0.8px;
+      margin-bottom: 22px;
+    }
+    .preco-antigo {
+      font-size: 1.05rem;
+      color: #aaa;
+      text-decoration: line-through;
+      margin-bottom: 6px;
+    }
+    .preco-atual {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+      color: var(--verde-escuro);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+    .preco-sub {
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 28px;
+    }
+    .oferta-divider {
+      height: 1px;
+      background: #eee;
+      margin: 24px 0;
+    }
+    .oferta-list {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 30px;
+    }
+    .oferta-list li {
+      padding: 8px 0;
+      font-size: 0.94rem;
+      color: var(--texto);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid #f5f5f5;
+    }
+    .oferta-list li:last-child { border-bottom: none; }
+    .oferta-trust {
+      font-size: 0.8rem;
+      color: #888;
+      margin-top: 16px;
+    }
+    .pagamento-info {
+      margin-top: 18px;
+      font-size: 0.88rem;
+      color: #999;
+      letter-spacing: 0.3px;
+    }
+    .pagamento-info span {
+      font-weight: 600;
+      color: var(--texto-sec);
+      margin: 0 6px;
+    }
+
+    /* ================================================
+       SEÇÃO 10: FAQ
+    ================================================ */
+    #faq { background: var(--bege); }
+    .faq-container {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      background: #fff;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.97rem;
+      font-weight: 600;
+      color: var(--texto);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      transition: color 0.3s;
+    }
+    .faq-question:hover { color: var(--verde-escuro); }
+    .faq-icon {
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: var(--verde-claro);
+      flex-shrink: 0;
+      transition: transform 0.35s ease;
+      line-height: 1;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      padding: 0 24px;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding: 0 24px 20px;
+    }
+    .faq-answer p {
+      font-size: 0.92rem;
+      color: var(--texto-sec);
+      line-height: 1.75;
+    }
+
+    /* ================================================
+       SEÇÃO 11: CTA FINAL
+    ================================================ */
+    #cta-final {
+      background: var(--verde-escuro);
+      text-align: center;
+      padding: 90px 0;
+    }
+    #cta-final h2 {
+      color: #fff;
+      max-width: 700px;
+      margin: 0 auto 22px;
+    }
+    #cta-final .cta-text {
+      color: rgba(255,255,255,0.85);
+      max-width: 600px;
+      margin: 0 auto 40px;
+      font-size: 1.02rem;
+      line-height: 1.8;
+    }
+    #cta-final .cta-aviso {
+      margin-top: 22px;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.65);
+    }
+
+    /* ================================================
+       RODAPÉ
+    ================================================ */
+    footer {
+      background: #1A1A1A;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer p {
+      font-size: 0.78rem;
+      color: #999;
+      line-height: 1.8;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    footer .footer-links {
+      margin-top: 14px;
+    }
+    footer .footer-links a {
+      color: #888;
+      text-decoration: none;
+      font-size: 0.78rem;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+    footer .footer-links a:hover { color: var(--verde-claro); }
+
+    /* ================================================
+       RESPONSIVE — TABLET (768–1024px)
+    ================================================ */
+    @media (max-width: 1024px) {
+      .recebe-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ================================================
+       RESPONSIVE — MOBILE (<768px)
+    ================================================ */
+    @media (max-width: 768px) {
+      section { padding: 55px 0; }
+      #hero { padding: 55px 0; }
+      #cta-final { padding: 55px 0; }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        text-align: center;
+      }
+      .hero-text p { max-width: 100%; }
+      .hero-text .btn-primary { width: 100%; }
+      .hero-image { order: 2; }
+      .hero-image img { max-width: 300px; }
+
+      .beneficios-grid { grid-template-columns: 1fr; }
+
+      .recebe-grid { grid-template-columns: 1fr; }
+
+      .ad-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .passos-grid { grid-template-columns: 1fr; }
+
+      .oferta-card { padding: 32px 22px; }
+      .preco-atual { font-size: 2.6rem; }
+
+      .btn-primary, .btn-dourado { width: 100%; }
+      .btn-primary.btn-inline, .btn-dourado.btn-inline { width: auto; }
+    }
+
+    /* ===== PULSE ANIMATION FOR MAIN CTA ===== */
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 6px 24px rgba(201,168,76,0.35); }
+      50% { box-shadow: 0 10px 40px rgba(201,168,76,0.65); }
+    }
+    .btn-pulse { animation: pulse-glow 2.5s ease-in-out infinite; }
+
+  </style>
+</head>
+<body>
+
+<!-- ================================================
+     SEÇÃO 1: HERO
+================================================ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-grid">
+
+      <!-- Coluna Esquerda: Texto -->
+      <div class="hero-text">
+        <span class="badge">🌿 Método 100% Natural</span>
+        <h1>Mulheres 35+ Estão Desinchando e Recuperando a Energia Com Sucos Naturais Simples</h1>
+        <p>Sem dieta maluca. Sem passar fome. Sem academia. Apenas ingredientes naturais que você encontra em qualquer feira.</p>
+        <a href="https://pay.kiwify.com.br/jVzttFC" target="_blank" class="btn-primary">
+          QUERO DESINCHAR AGORA — R$ 24,90
+        </a>
+        <p class="hero-trust">✅ Acesso imediato &nbsp;·&nbsp; 🔒 Compra segura</p>
+      </div>
+
+      <!-- Coluna Direita: Mockup -->
+      <div class="hero-image">
+        <img
+          src="mockup.png"
+          alt="E-book Projeto Detox Feminino — Sucos Naturais Para Mulheres 35+"
+        >
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 2: IDENTIFICAÇÃO COM A DOR
+================================================ -->
+<section id="dor">
+  <div class="container">
+    <h2 class="section-title">Você se identifica com alguma dessas situações?</h2>
+    <div class="divider"></div>
+
+    <ul class="dor-list">
+      <li><span class="dor-emoji">😔</span><span>Sente que depois dos 35 emagrecer ficou impossível</span></li>
+      <li><span class="dor-emoji">😔</span><span>A barriga parece que só aumenta, mesmo sem exagerar na comida</span></li>
+      <li><span class="dor-emoji">😔</span><span>As roupas estão apertando e você evita se olhar no espelho</span></li>
+      <li><span class="dor-emoji">😔</span><span>O cansaço tomou conta da sua rotina inteira</span></li>
+      <li><span class="dor-emoji">😔</span><span>Já tentou dieta, passou fome, e nada funcionou de verdade</span></li>
+      <li><span class="dor-emoji">😔</span><span>Sente que perdeu o controle do próprio corpo</span></li>
+    </ul>
+
+    <div class="dor-text-block">
+      <p>Se você disse <strong>SIM</strong> para pelo menos uma dessas situações, saiba que o problema <strong>NÃO é você</strong>. Depois dos 35, o corpo da mulher muda. O metabolismo fica mais lento, os hormônios mudam, a retenção de líquido aumenta, o intestino fica preso. E nenhuma dieta milagrosa resolve isso. Mas existe uma forma <strong>natural, simples e acessível</strong> de ajudar seu corpo a funcionar melhor.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 3: APRESENTAÇÃO DO PRODUTO
+================================================ -->
+<section id="produto">
+  <div class="container">
+    <h2 class="section-title">Conheça o Projeto Detox Feminino</h2>
+    <p class="section-subtitle">O e-book que está ajudando milhares de mulheres a transformar seu corpo com sucos naturais</p>
+
+    <div class="produto-mockup">
+      <img
+        src="mockup.png"
+        alt="E-book Projeto Detox Feminino"
+      >
+    </div>
+
+    <div class="beneficios-grid">
+      <div class="beneficio-item"><span class="check-icon">✅</span> Reduzir o inchaço abdominal em poucos dias</div>
+      <div class="beneficio-item"><span class="check-icon">✅</span> Melhorar sua digestão e acabar com o intestino preso</div>
+      <div class="beneficio-item"><span class="check-icon">✅</span> Recuperar sua energia e disposição durante o dia</div>
+      <div class="beneficio-item"><span class="check-icon">✅</span> Controlar a fome emocional e a vontade de doces</div>
+      <div class="beneficio-item"><span class="check-icon">✅</span> Voltar a vestir as roupas que você ama</div>
+      <div class="beneficio-item"><span class="check-icon">✅</span> Se sentir bem no espelho de novo</div>
+    </div>
+
+    <p class="produto-bottom-text">Tudo isso usando ingredientes simples que você já tem na sua cozinha ou encontra em qualquer feira. 🍋🥬🥒</p>
+
+    <div class="produto-cta">
+      <a href="https://pay.kiwify.com.br/jVzttFC" target="_blank" class="btn-primary">
+        QUERO O E-BOOK AGORA — R$ 24,90
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 4: O QUE VOCÊ VAI RECEBER
+================================================ -->
+<section id="recebe">
+  <div class="container">
+    <h2 class="section-title">Veja tudo que você recebe hoje</h2>
+    <div class="divider"></div>
+
+    <div class="recebe-grid">
+
+      <div class="recebe-card">
+        <span class="recebe-emoji">📖</span>
+        <h3>E-book Completo</h3>
+        <p class="recebe-subtitle">17 capítulos práticos</p>
+        <p>Guia direto com tudo sobre sucos detox e emagrecimento para mulheres 35+</p>
+      </div>
+
+      <div class="recebe-card">
+        <span class="recebe-emoji">🥤</span>
+        <h3>Receitas de Sucos</h3>
+        <p class="recebe-subtitle">Testados e aprovados</p>
+        <p>Receitas simples e deliciosas com ingredientes acessíveis</p>
+      </div>
+
+      <div class="recebe-card">
+        <span class="recebe-emoji">📅</span>
+        <h3>Plano de 7 Dias</h3>
+        <p class="recebe-subtitle">Pronto pra seguir</p>
+        <p>Plano dia a dia, sem complicação, com resultados reais</p>
+      </div>
+
+      <div class="recebe-card">
+        <span class="recebe-emoji">🛒</span>
+        <h3>Lista de Compras</h3>
+        <p class="recebe-subtitle">Da semana toda</p>
+        <p>Saiba exatamente o que comprar na feira sem desperdiçar</p>
+      </div>
+
+      <div class="recebe-card">
+        <span class="recebe-emoji">⭐</span>
+        <h3>10 Receitas Extras</h3>
+        <p class="recebe-subtitle">Bônus exclusivo</p>
+        <p>Mais variedade para nunca enjoar</p>
+      </div>
+
+      <div class="recebe-card">
+        <span class="recebe-emoji">🏆</span>
+        <h3>Desafio 7 Dias</h3>
+        <p class="recebe-subtitle">Comece hoje</p>
+        <p>Desafio especial para resultados visíveis</p>
+      </div>
+
+      <div class="recebe-card">
+        <span class="recebe-emoji">💚</span>
+        <h3>Dicas de Rotina</h3>
+        <p class="recebe-subtitle">Sono, alimentação, estresse</p>
+        <p>Porque emagrecer não é só sobre comida</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 5: PARA QUEM É
+================================================ -->
+<section id="paraquem">
+  <div class="container">
+    <h2 class="section-title">Este e-book é para você que...</h2>
+    <div class="divider"></div>
+
+    <ul class="paraquem-list">
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Tem mais de 35 anos e sente que o corpo mudou</li>
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Está inchada e cansada o tempo todo</li>
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Já tentou dieta e não conseguiu manter</li>
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Quer emagrecer sem sofrimento e sem passar fome</li>
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Busca algo natural, simples e acessível</li>
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Quer voltar a se sentir bem consigo mesma</li>
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Não tem tempo pra dietas complicadas</li>
+      <li><span style="color:var(--verde-claro);font-size:1.1rem;flex-shrink:0;">✅</span> Quer resultados reais com consistência</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 6: RESULTADOS ESPERADOS
+================================================ -->
+<section id="resultados">
+  <div class="container">
+    <h2 class="section-title">O que muitas mulheres percebem já na primeira semana</h2>
+    <div class="divider"></div>
+
+    <ul class="resultados-list">
+      <li><span style="color:var(--verde-escuro);font-size:1.1rem;flex-shrink:0;">✔️</span> Menos inchaço — barriga mais leve logo nos primeiros dias</li>
+      <li><span style="color:var(--verde-escuro);font-size:1.1rem;flex-shrink:0;">✔️</span> Mais energia e disposição para a rotina</li>
+      <li><span style="color:var(--verde-escuro);font-size:1.1rem;flex-shrink:0;">✔️</span> Roupas ficando mais confortáveis</li>
+      <li><span style="color:var(--verde-escuro);font-size:1.1rem;flex-shrink:0;">✔️</span> Intestino funcionando melhor e mais regular</li>
+      <li><span style="color:var(--verde-escuro);font-size:1.1rem;flex-shrink:0;">✔️</span> Menos vontade de comer doce e besteiras</li>
+      <li><span style="color:var(--verde-escuro);font-size:1.1rem;flex-shrink:0;">✔️</span> Melhora da pele e do bem-estar geral</li>
+      <li><span style="color:var(--verde-escuro);font-size:1.1rem;flex-shrink:0;">✔️</span> Mais autoestima e vontade de cuidar de si mesma</li>
+    </ul>
+
+    <p class="resultados-note">* Os resultados variam de pessoa para pessoa, mas a maioria das mulheres que segue o plano já percebe mudanças nos primeiros 7 dias.</p>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 7: ANTES E DEPOIS
+================================================ -->
+<section id="antesdepois">
+  <div class="container">
+    <h2 class="section-title">A transformação começa por dentro</h2>
+    <div class="divider"></div>
+
+    <div class="ad-grid">
+
+      <div class="ad-col ad-antes">
+        <div class="ad-col-title">❌ ANTES</div>
+        <ul class="ad-list">
+          <li><span style="color:#e74c3c;">❌</span> Barriga inchada</li>
+          <li><span style="color:#e74c3c;">❌</span> Cansaço constante</li>
+          <li><span style="color:#e74c3c;">❌</span> Roupas apertadas</li>
+          <li><span style="color:#e74c3c;">❌</span> Baixa autoestima</li>
+          <li><span style="color:#e74c3c;">❌</span> Dietas que não funcionam</li>
+          <li><span style="color:#e74c3c;">❌</span> Intestino preso</li>
+          <li><span style="color:#e74c3c;">❌</span> Desânimo</li>
+        </ul>
+      </div>
+
+      <div class="ad-col ad-depois">
+        <div class="ad-col-title">✅ DEPOIS</div>
+        <ul class="ad-list">
+          <li><span style="color:var(--verde-claro);">✅</span> Barriga mais leve</li>
+          <li><span style="color:var(--verde-claro);">✅</span> Energia e disposição</li>
+          <li><span style="color:var(--verde-claro);">✅</span> Volta a vestir o que gosta</li>
+          <li><span style="color:var(--verde-claro);">✅</span> Confiança e autoestima</li>
+          <li><span style="color:var(--verde-claro);">✅</span> Mudanças sustentáveis</li>
+          <li><span style="color:var(--verde-claro);">✅</span> Intestino regulado</li>
+          <li><span style="color:var(--verde-claro);">✅</span> Motivação e bem-estar</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 8: COMO FUNCIONA
+================================================ -->
+<section id="comofunciona">
+  <div class="container">
+    <h2 class="section-title">Simples assim: 3 passos para começar</h2>
+    <div class="divider"></div>
+
+    <div class="passos-grid">
+
+      <div class="passo-item">
+        <div class="passo-num">1</div>
+        <h3>Faça sua compra</h3>
+        <p>Clique no botão, faça o pagamento seguro e receba acesso imediato no seu e-mail</p>
+      </div>
+
+      <div class="passo-item">
+        <div class="passo-num">2</div>
+        <h3>Siga o plano</h3>
+        <p>Leia o e-book, escolha suas receitas favoritas e comece o Plano Detox de 7 Dias</p>
+      </div>
+
+      <div class="passo-item">
+        <div class="passo-num">3</div>
+        <h3>Veja os resultados</h3>
+        <p>Em poucos dias você vai sentir seu corpo mais leve, com mais energia e menos inchaço</p>
+      </div>
+
+    </div>
+
+    <div class="comofunciona-cta">
+      <a href="https://pay.kiwify.com.br/jVzttFC" target="_blank" class="btn-primary">
+        QUERO COMEÇAR AGORA — R$ 24,90
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 9: OFERTA E PREÇO
+================================================ -->
+<section id="oferta">
+  <div class="container">
+    <h2 class="section-title">Quanto custa investir na sua saúde e autoestima?</h2>
+    <p class="oferta-intro">Menos do que um lanche no shopping. Menos do que uma pizza no delivery.</p>
+
+    <div class="oferta-card">
+      <div class="oferta-badge">🔥 OFERTA ESPECIAL</div>
+      <p class="preco-antigo">De R$ 97,00</p>
+      <div class="preco-atual">R$ 24,90</div>
+      <p class="preco-sub">Pagamento único · Acesso vitalício</p>
+
+      <div class="oferta-divider"></div>
+
+      <ul class="oferta-list">
+        <li><span style="color:var(--verde-claro);">✅</span> E-book completo com 17 capítulos</li>
+        <li><span style="color:var(--verde-claro);">✅</span> Receitas de sucos detox testados</li>
+        <li><span style="color:var(--verde-claro);">✅</span> Plano Detox de 7 dias</li>
+        <li><span style="color:var(--verde-claro);">✅</span> Lista de compras da semana</li>
+        <li><span style="color:var(--verde-claro);">✅</span> 10 receitas extras de bônus</li>
+        <li><span style="color:var(--verde-claro);">✅</span> Desafio Detox Feminino de 7 dias</li>
+        <li><span style="color:var(--verde-claro);">✅</span> Dicas de alimentação, sono e rotina</li>
+      </ul>
+
+      <div class="oferta-divider"></div>
+
+      <a href="https://pay.kiwify.com.br/jVzttFC" target="_blank" class="btn-dourado btn-full btn-pulse">
+        SIM, EU QUERO DESINCHAR — R$ 24,90
+      </a>
+
+      <p class="oferta-trust">🔒 Compra 100% segura · Acesso imediato</p>
+
+      <p class="pagamento-info">
+        <span>PIX</span> · <span>Cartão de Crédito</span> · <span>Boleto</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 10: FAQ
+================================================ -->
+<section id="faq">
+  <div class="container">
+    <h2 class="section-title">Perguntas Frequentes</h2>
+    <div class="divider"></div>
+
+    <div class="faq-container">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Funciona mesmo?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Os sucos detox são aliados comprovados para melhorar digestão, reduzir inchaço e aumentar energia. O e-book reúne as melhores receitas e um plano de 7 dias testado. Os resultados dependem da sua constância, mas a maioria das mulheres percebe diferença já nos primeiros dias.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Preciso de ingredientes caros ou difíceis de encontrar?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Não. Todos os ingredientes são simples e acessíveis — limão, couve, gengibre, pepino, hortelã, maçã, abacaxi. Você encontra em qualquer feira ou supermercado.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Substitui consulta médica?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Não. O e-book tem caráter informativo e educativo. Em caso de condições de saúde específicas, recomendamos sempre consultar um profissional.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Como recebo o e-book?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Imediatamente após a confirmação do pagamento, você recebe o acesso no seu e-mail. É tudo digital, não precisa esperar entrega.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Funciona para mulheres acima de 50 anos?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Sim! O conteúdo foi pensado para mulheres 35+, mas funciona para qualquer idade. Os sucos e dicas são naturais e seguros.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Preciso fazer academia junto?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Não. O e-book mostra como ter resultados com mudanças simples na alimentação e na rotina. Caminhadas leves ajudam, mas não é obrigatório.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          O pagamento é seguro?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Sim. O pagamento é processado pela Kiwify, uma das maiores plataformas de produtos digitais do Brasil, com certificado SSL e criptografia de dados.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================
+     SEÇÃO 11: CTA FINAL
+================================================ -->
+<section id="cta-final">
+  <div class="container">
+    <h2>Você está a um clique de começar sua transformação</h2>
+    <p class="cta-text">Não espere a próxima segunda-feira. Não espere o próximo mês. Seu corpo precisa de cuidado AGORA. Comece hoje com algo simples, natural e que realmente funciona.</p>
+
+    <a href="https://pay.kiwify.com.br/jVzttFC" target="_blank" class="btn-dourado btn-pulse" style="font-size:1.1rem;padding:22px 48px;">
+      QUERO MEU PROJETO DETOX FEMININO — R$ 24,90
+    </a>
+
+    <p class="cta-aviso">⚠️ Esse valor promocional pode mudar a qualquer momento. Garanta o seu agora.</p>
+  </div>
+</section>
+
+
+<!-- ================================================
+     RODAPÉ
+================================================ -->
+<footer>
+  <div class="container">
+    <p>Projeto Detox Feminino © 2025 — Todos os direitos reservados.</p>
+    <p style="margin-top:8px;">Este produto não substitui orientação médica. Consulte um profissional de saúde.</p>
+    <p style="margin-top:4px;">Este site não é afiliado ao Facebook, Instagram ou Meta Platforms Inc.</p>
+    <div class="footer-links">
+      <a href="#">Termos de Uso</a>
+      <a href="#">Política de Privacidade</a>
+      <a href="#">Contato</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ================================================
+     JAVASCRIPT — FAQ ACCORDION
+================================================ -->
+<script>
+  // FAQ Accordion
+  document.querySelectorAll('.faq-question').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var item = this.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(function(el) {
+        el.classList.remove('open');
+        el.querySelector('.faq-icon').textContent = '+';
+      });
+
+      // Open clicked if it was closed
+      if (!isOpen) {
+        item.classList.add('open');
+        item.querySelector('.faq-icon').textContent = '×';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
